@@ -1,4 +1,10 @@
-# Image-Resolution-Effect-on-Model-Accurecy
-Exprimenting Image Resolution effect on Model accurecy:
-The project was involve using TOTV and TVTV methods on Cifar-10, and fashion-Mnist datasets.
-The porpose of the project was to implement a paper that uses these methods and compare the result published on paper with the result from our expriment.
+# Image Resolution Analysis
+
+Study of the effect of input image resolution on classification accuracy. The experiments reproduce and compare the TOTV and TVTV approaches on CIFAR-10 and Fashion-MNIST.
+
+## Notebooks
+
+- [CIFAR-10 experiments](Cifar10%20dataset.ipynb)
+- [Fashion-MNIST experiments](fashion-mnist%20dataset.ipynb)
+
+The notebooks contain the experimental setup and results for each dataset.
